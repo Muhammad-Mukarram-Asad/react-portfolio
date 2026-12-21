@@ -1,0 +1,133 @@
+.header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+  border-bottom: 1px solid transparent;
+  transition: background-color 0.3s, border-color 0.3s, backdrop-filter 0.3s;
+}
+
+.scrolled {
+  background: color-mix(in srgb, var(--bg) 78%, transparent);
+  border-bottom-color: var(--border);
+  backdrop-filter: saturate(180%) blur(14px);
+  -webkit-backdrop-filter: saturate(180%) blur(14px);
+}
+
+.nav {
+  height: var(--nav-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.links {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--bg-elevated) 70%, transparent);
+}
+
+.link {
+  display: block;
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+  color: var(--text-muted);
+  transition: color 0.2s, background-color 0.2s;
+}
+
+.link:hover {
+  color: var(--text);
+}
+
+.link.active {
+  color: var(--text);
+  background: var(--surface-hover);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.resume {
+  height: 40px;
+  padding: 0 18px;
+  font-size: 14px;
+}
+
+.menuButton {
+  display: none;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+}
+
+.mobileMenu {
+  position: absolute;
+  inset: var(--nav-height) 0 auto;
+  height: calc(100dvh - var(--nav-height));
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  overflow-y: auto;
+}
+
+.mobileMenu ul {
+  display: flex;
+  flex-direction: column;
+  padding-block: 24px 40px;
+}
+
+.mobileMenu li > a:not(:global(.btn)) {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 16px 0;
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  border-bottom: 1px solid var(--border);
+}
+
+.mobileMenu li > a span {
+  font-size: 13px;
+  color: var(--accent);
+}
+
+.mobileMenu li > a.active {
+  color: var(--accent);
+}
+
+.mobileMenu :global(.btn) {
+  width: 100%;
+  margin-top: 32px;
+}
+
+@media (max-width: 860px) {
+  .links,
+  .resume {
+    display: none;
+  }
+
+  .menuButton {
+    display: grid;
+  }
+}

@@ -1,0 +1,38 @@
+.footer {
+  border-top: 1px solid var(--border);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 28px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s;
+}
+
+.actions a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .inner {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-bottom: 96px;
+  }
+}
