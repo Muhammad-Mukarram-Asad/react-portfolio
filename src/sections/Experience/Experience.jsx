@@ -1,9 +1,9 @@
 import { useRef, useState } from "react";
 import { AnimatePresence, m } from "motion/react";
 import { LuMapPin } from "react-icons/lu";
-import { experience } from "../data/experience";
-import SectionHeader from "../components/SectionHeader";
-import Reveal from "../components/Reveal";
+import { experience } from "../../data/experience";
+import SectionHeader from "../../components/SectionHeader/SectionHeader";
+import Reveal from "../../components/Reveal/Reveal";
 import styles from "./Experience.module.css";
 
 export default function Experience() {

@@ -1,7 +1,7 @@
 import { LuAward, LuGraduationCap } from "react-icons/lu";
-import { certifications, education } from "../data/education";
-import SectionHeader from "../components/SectionHeader";
-import Reveal from "../components/Reveal";
+import { certifications, education } from "../../data/education";
+import SectionHeader from "../../components/SectionHeader/SectionHeader";
+import Reveal from "../../components/Reveal/Reveal";
 import styles from "./Education.module.css";
 
 export default function Education() {

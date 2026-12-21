@@ -1,6 +1,6 @@
-import { skillGroups } from "../data/skills";
-import SectionHeader from "../components/SectionHeader";
-import Reveal from "../components/Reveal";
+import { skillGroups } from "../../data/skills";
+import SectionHeader from "../../components/SectionHeader/SectionHeader";
+import Reveal from "../../components/Reveal/Reveal";
 import styles from "./Skills.module.css";
 
 export default function Skills() {

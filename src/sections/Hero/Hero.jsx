@@ -1,8 +1,8 @@
 import { m } from "motion/react";
 import { LuArrowRight, LuDownload, LuMail, LuMapPin } from "react-icons/lu";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa6";
-import { profile, stats } from "../data/profile";
-import CountUp from "../components/CountUp";
+import { profile, stats } from "../../data/profile";
+import CountUp from "../../components/CountUp/CountUp";
 import styles from "./Hero.module.css";
 
 const container = {

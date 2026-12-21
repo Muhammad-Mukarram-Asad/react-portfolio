@@ -1,4 +1,4 @@
-import Reveal from "./Reveal";
+import Reveal from "../Reveal/Reveal";
 import styles from "./SectionHeader.module.css";
 
 export default function SectionHeader({ index, eyebrow, title, description }) {

@@ -1,6 +1,6 @@
 import { LuArrowUp } from "react-icons/lu";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa6";
-import { profile } from "../data/profile";
+import { profile } from "../../data/profile";
 import styles from "./Footer.module.css";
 
 export default function Footer() {

@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, m } from "motion/react";
 import { LuDownload, LuMenu, LuX } from "react-icons/lu";
-import { navLinks, profile } from "../data/profile";
-import { useActiveSection } from "../hooks/useActiveSection";
-import ThemeToggle from "./ThemeToggle";
+import { navLinks, profile } from "../../data/profile";
+import { useActiveSection } from "../../hooks/useActiveSection";
+import ThemeToggle from "../ThemeToggle/ThemeToggle";
 import styles from "./Navbar.module.css";
 
 const sectionIds = ["top", ...navLinks.map((link) => link.id), "education"];

@@ -2,9 +2,9 @@ import { useState } from "react";
 import { AnimatePresence, m } from "motion/react";
 import { LuCheck, LuCircleAlert, LuCopy, LuLoaderCircle, LuMapPin, LuPhone, LuSend } from "react-icons/lu";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa6";
-import { profile } from "../data/profile";
-import SectionHeader from "../components/SectionHeader";
-import Reveal from "../components/Reveal";
+import { profile } from "../../data/profile";
+import SectionHeader from "../../components/SectionHeader/SectionHeader";
+import Reveal from "../../components/Reveal/Reveal";
 import styles from "./Contact.module.css";
 
 const FORM_ENDPOINT = "https://formspree.io/f/mbjnzzno";

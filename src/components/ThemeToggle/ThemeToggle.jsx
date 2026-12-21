@@ -1,6 +1,6 @@
 import { AnimatePresence, m } from "motion/react";
 import { LuMoon, LuSun } from "react-icons/lu";
-import { useTheme } from "../hooks/useTheme";
+import { useTheme } from "../../hooks/useTheme";
 import styles from "./ThemeToggle.module.css";
 
 export default function ThemeToggle() {

@@ -43,8 +43,8 @@ src/
     projects.js         side projects
     skills.js           skill groups and marquee
     education.js        degree and certifications
-  sections/             one component + CSS module per page section
-  components/           shared UI (Navbar, Footer, ThemeToggle, Reveal, ...)
+  sections/             one folder per page section (e.g. Hero/Hero.jsx + Hero.module.css)
+  components/           one folder per shared UI piece (Navbar, Footer, ThemeToggle, ...)
   hooks/                useTheme, useActiveSection
   styles/global.css     theme tokens, resets and shared utility classes
   assets/projects/      project screenshots

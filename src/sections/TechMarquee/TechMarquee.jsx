@@ -1,4 +1,4 @@
-import { marquee } from "../data/skills";
+import { marquee } from "../../data/skills";
 import styles from "./TechMarquee.module.css";
 
 export default function TechMarquee() {

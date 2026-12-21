@@ -1,6 +1,6 @@
-import { featuredWork } from "../data/work";
-import SectionHeader from "../components/SectionHeader";
-import Reveal from "../components/Reveal";
+import { featuredWork } from "../../data/work";
+import SectionHeader from "../../components/SectionHeader/SectionHeader";
+import Reveal from "../../components/Reveal/Reveal";
 import styles from "./Work.module.css";
 
 export default function Work() {

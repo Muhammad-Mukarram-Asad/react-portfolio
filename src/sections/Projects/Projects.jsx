@@ -1,9 +1,9 @@
 import { LuArrowUpRight } from "react-icons/lu";
 import { FaGithub } from "react-icons/fa6";
-import { projects } from "../data/projects";
-import { profile } from "../data/profile";
-import SectionHeader from "../components/SectionHeader";
-import Reveal from "../components/Reveal";
+import { projects } from "../../data/projects";
+import { profile } from "../../data/profile";
+import SectionHeader from "../../components/SectionHeader/SectionHeader";
+import Reveal from "../../components/Reveal/Reveal";
 import styles from "./Projects.module.css";
 
 export default function Projects() {
