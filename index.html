@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>M. Mukarram Asad — Full Stack Developer (Frontend-Focused)</title>
+    <meta
+      name="description"
+      content="Full Stack Developer (frontend-focused) in Karachi with 3+ years building production fintech and computer-vision SaaS with React.js, Next.js, TypeScript, Node.js and FastAPI."
+    />
+    <meta name="theme-color" content="#0b0b0c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="M. Mukarram Asad — Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Frontend-focused Full Stack Developer building fintech and computer-vision products with React.js, Next.js and TypeScript."
+    />
+    <meta property="og:url" content="https://mukarram-portfolio.netlify.app/" />
+    <link rel="canonical" href="https://mukarram-portfolio.netlify.app/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <script>
+      (function () {
+        var stored = localStorage.getItem("theme");
+        var theme = stored || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('meta[name="theme-color"]').content = theme === "light" ? "#fafaf9" : "#0b0b0c";
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to view this portfolio.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <!--
+    <script src="https://cdn.botpress.cloud/webchat/v2.2/inject.js" defer></script>
+    <script src="https://files.bpcontent.cloud/2025/02/02/19/20250202195519-0WWNMXBL.js" defer></script>
+    -->
+  </body>
+</html>
